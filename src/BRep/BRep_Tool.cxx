@@ -351,7 +351,7 @@ Handle(Geom2d_Curve) BRep_Tool::CurveOnSurface(const TopoDS_Edge&          E,
 
 //=======================================================================
 // function : CurveOnPlane
-// purpose  : For planar surface returns projection of the edge on the plane
+// purpose  : For planar surface returns projection of the edge on the plane, 反求计算平面上的pcurve
 //=======================================================================
 Handle(Geom2d_Curve) BRep_Tool::CurveOnPlane(const TopoDS_Edge&          E,
                                              const Handle(Geom_Surface)& S,
